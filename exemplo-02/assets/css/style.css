@@ -1,29 +1,29 @@
 body {
-    font-family:Arial, Helvetica, sans-serif;
+    font-family: Arial, sans-serif;
     text-align: center;
-    background-color: aliceblue;
+    background-color: #f4f4f4;
     margin: 0;
     padding: 40px;
 }
 
 main {
-    background-color: aliceblue;
+    background-color: white;
     border-radius: 10px;
     max-width: 600px;
     margin: auto;
     padding: 20px;
-    box-shadow: 0 0 10px black (0, 0, 0, 0.1);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
 }
 
 h1 {
-    color:black;
+    color: #333;
 }
 
 img {
     width: 100%;
     border-radius: 8px;
     margin: 20px 0;
-    transition: 0.5s;
+    transition: transform 0.5s;
 }
 
 img:hover {
@@ -31,16 +31,17 @@ img:hover {
 }
 
 button {
-    background-color: blue;
-    color: aliceblue;
+    background-color: #007bff;
+    color: white;
     border: none;
     padding: 10px 16px;
     margin: 5px;
     border-radius: 8px;
     cursor: pointer;
-    transition: backgroud-color 0.3s
+    transition: background-color 0.3s;
 }
 
 button:hover {
-     backgroud-color: blue
+    background-color: #0056b3;
 }
+/* fim */
